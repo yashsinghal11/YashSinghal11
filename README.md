@@ -5,7 +5,7 @@
 
 ### 📖 About Me
 
-- 👨‍💻 I am a recent graduate with hands-on knowledge in Python, C++, TypeScript, Git, and GitHub.
+- 👨‍💻 I am a 2025 graduate with hands-on knowledge in Python, C++, TypeScript, Git, and GitHub.
 - 🌟 I enjoy building projects and exploring new technologies to solve real-world problems.
 - 🚀 Currently learning Machine Learning, Artificial Intelligence, and Data Science to expand my technical skillset.
 - 💡 My goal is to develop efficient, modular, and scalable solutions while continuously improving my skills.

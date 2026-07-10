@@ -33,7 +33,7 @@
 - 🧱 Designed a modular wall-climbing drone with C++ control logic and optimized system-level performance.
 - ⚡ Reduced communication latency by 25% via 🔌 serial debugging and firmware tuning.
 - ✅ Achieved 100% successful test rate under lab conditions with robust code and hardware integration.
-🛠️ Skills: C++ 🧠, Embedded Systems 🤖, Serial Communication 📡, Git 🔧, Algorithms 📚
+🛠️ Skills: C 🧠, Embedded Systems 🤖, Serial Communication 📡, Git 🔧, Algorithms 📚
 
 
 ---
@@ -43,7 +43,7 @@
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-FFB300?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/OOP's-6E4EAF?style=for-the-badge"/>

@@ -1,71 +1,144 @@
-<h2 align="center">Hi 👋, I'm Yash Singhal</h2>
-<h3 align="center">Code Newbie with Big Dreams | Python, C++ | AI/ML & Data Science Explorer</h3>
+
+
+\<h2 align="center">Hi 👋, I'm Yash Singhal\</h2>
+\<h3 align="center">Data Science | Data Analysis | Machine Learning | Data Engineering\</h3>
+
+\<p align="center">
+&#x20; \<em>Turning data into insights and building solutions through code.\</em>
+\</p>
 
 ---
 
-### 📖 About Me
+### 👨‍💻 About Me
 
-- 👨‍💻 I am a 2025 graduate with hands-on knowledge in Python, C++, TypeScript, Git, and GitHub.
-- 🌟 I enjoy building projects and exploring new technologies to solve real-world problems.
-- 🚀 Currently learning Machine Learning, Artificial Intelligence, and Data Science to expand my technical skillset.
-- 💡 My goal is to develop efficient, modular, and scalable solutions while continuously improving my skills.
-
----
-
-### 💼 Work / Experience
-
-👨‍🔬 Project Associate – ADAS Research Project
-🏛️ Indian Institute of Technology Roorkee – Civil Engineering Dept. | 📅 Aug 2025
-💰 Stipend: ₹30,000/month
-- 🧠 Developed Python-based ADAS modules on Jetson Nano (Ubuntu) for real-time 🚗 vehicle detection, 📍 tracking, and 🎥 camera calibration.
-- 🤖 Implemented self-training regression models with 🔁 automated loading, enabling zero-touch deployment without manual retraining.
-🛠️ Skills: Python 🐍, Jetson Nano, Ubuntu, Computer Vision 👁️, Machine Learning 📊
-
-💻 Python Development Intern
-🏢 Pinnacle Labs | 🏠 Remote | 📅 June – July 2025
-- ⏰ Built a GUI-based alarm clock featuring 🎵 custom tones, 💤 snooze, and 📆 daily/weekly scheduling.
-- 📅 Created a calendar tool with integrated ✅ task scheduling to enhance user productivity.
-🛠️ Skills: Python 🐍, Tkinter (or PyQt if used), OOP, UX Design 🎨
-
-🚁 Wall Climbing Drone Project
-📅 July – Sept 2024 | 🤝 In collaboration with CBRI Scientists
-🧰 Technologies: C++ 💻, Data Structures & Algorithms 🧮, Git 🔧, HTML/CSS 🌐
-- 🧱 Designed a modular wall-climbing drone with C++ control logic and optimized system-level performance.
-- ⚡ Reduced communication latency by 25% via 🔌 serial debugging and firmware tuning.
-- ✅ Achieved 100% successful test rate under lab conditions with robust code and hardware integration.
-🛠️ Skills: C 🧠, Embedded Systems 🤖, Serial Communication 📡, Git 🔧, Algorithms 📚
-
+- 🎓 B.Tech graduate in Electronics and Communication Engineering (2025).
+- 📊 Junior Data Scientist Intern at **Cron Labs Solutions**, Bengaluru.
+- 🐍 Hands-on exposure to Python, SQL, Pandas, NumPy, Excel, Tableau, and Power BI.
+- 🤖 Learning and exploring Machine Learning algorithms, models, and core concepts.
+- ⚙️ Familiar with Data Engineering concepts, ETL pipelines, data processing, and data warehousing.
+- 💻 Good understanding of Data Structures & Algorithms, Object-Oriented Programming, and Python development.
+- 🐧 Comfortable with Linux commands, Git, and GitHub for development and version control.
+- 🚀 Interested in solving real-world problems through data analysis, machine learning, and scalable data solutions.
 
 ---
 
-### 🛠️ Skills & Technologies:
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DSA-FFB300?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OOP's-6E4EAF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+### 💼 Experience
+
+**Junior Data Scientist Intern | Cron Labs Solutions**
+
+📍 Bengaluru, India | 📅 November 2026 – Present
+
+- 📊 Working on a client-facing data analysis project involving business data reconciliation and reporting.
+- 📈 Using Tableau and Excel to analyze datasets, compare business metrics, and investigate discrepancies.
+- 🔍 Performing data validation, identifying mismatches, and investigating differences across reports.
+- 🤝 Gaining practical exposure to client discussions, business requirements, and data-driven decision-making.
+
+**Technologies:** Python, SQL, Excel, Tableau, Data Analysis, Data Reconciliation.
 
 ---
 
-## 📊 GitHub Stats:
+### 🚀 Projects
 
-<div align="left">
+**🌦️ Weather Data Engineering Pipeline**
 
-  <img src="https://github-readme-stats.vercel.app/api?username=yashsinghal11&show_icons=true&theme=radical&hide_border=true" height="180px"/>
+*End-to-End Data Engineering Project*
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashsinghal11&layout=compact&theme=radical&hide_border=true" height="180px"/>
+- 🐍 Built a Python-based data pipeline to ingest historical weather data from the Open-Meteo Archive API.
+- 🏗️ Implemented a Bronze-Silver-Gold architecture for structured data processing.
+- 🥉 Stored raw weather data in SeaweedFS using its S3-compatible interface.
+- 🥈 Processed and cleaned data using Pandas, including handling missing values, duplicates, and data transformations.
+- 🥇 Used Apache Spark to perform transformations and generate daily weather aggregations.
+- 🗄️ Loaded processed data into PostgreSQL using a dimensional warehouse structure with `dim_date` and `fact_weather_daily`.
+- 🔄 Integrated Apache Airflow to orchestrate the pipeline through scheduled and dependent tasks.
+- 🐳 Used Docker for containerized infrastructure and DynamoDB Local for ingestion metadata tracking.
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashsinghal11&theme=radical&hide_border=true" height="180px"/>
+**Technologies:** Python, Pandas, PySpark, Apache Spark, Apache Airflow, PostgreSQL, SeaweedFS, DynamoDB, Docker, Git, GitHub.
 
-</div>
+**🌙 Moon Missions Analysis Dashboard**
+
+*Data Analysis & Visualization Project*
+
+- 📊 Developed an interactive Power BI dashboard to analyze lunar missions conducted by major space agencies.
+- 🌍 Performed country-wise comparisons of mission counts, outcomes, and success rates.
+- 📅 Analyzed historical mission trends and developments through timeline visualizations.
+- 💰 Explored estimated mission budgets and expenditure comparisons.
+- 📈 Created interactive visualizations to present analytical findings and support data-driven insights.
+
+**Technologies:** Power BI, Excel, CSV, Data Analysis, Data Visualization.
+
+**GitHub:** [Moon Missions Analysis Dashboard](https://github.com/yashsinghal11/Data-Analysis-of-moon-projects-of-different-Countries)
 
 ---
 
-### 📬 Contact Me:
-- Email: [yashsinghal533@gmail.com](mailto:yashsinghal533@gmail.com)
-- LinkedIn: [Yash Singhal](https://www.linkedin.com/in/yash-singhal-gbpiet)
+### 🛠️ Skills & Technologies
+
+**Programming Languages**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
+\</p>
+
+**Data Analysis & Visualization**
+
+\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \</p>
+
+**Machine Learning & Data Science**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data_Analysis-4285F4?style=for-the-badge](https://img.shields.io/badge/Data_Analysis-4285F4?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/ML_Algorithms-FF6F00?style=for-the-badge](https://img.shields.io/badge/ML_Algorithms-FF6F00?style=for-the-badge)"/>
+\</p>
+
+**Data Engineering & Tools**
+
+\<p>   \<img src="[https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/> \</p>
+
+**Core Computer Science Concepts**
+
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Time and Space Complexity
+- Problem Solving
+- ETL / ELT Concepts
+- Data Warehousing
+- Data Pipeline Architecture
+
+---
+
+### 📜 Certifications
+
+- 🐍 **Python Programming** – Great Learning
+- 🗄️ **MySQL for Data Science** – Simplilearn
+
+---
+
+### 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=yashsinghal11&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=yashsinghal11\&show_icons=true\&theme=radical\&hide_border=true)" height="180px"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yashsinghal11&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yashsinghal11\&layout=compact\&theme=radical\&hide_border=true)" height="180px"/>
+
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=yashsinghal11&theme=radical&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=yashsinghal11\&theme=radical\&hide_border=true)" height="180px"/>
+
+\</div>
+
+---
+
+### 📬 Connect With Me
+
+- 📧 Email: [yashsinghal533@gmail.com](mailto\:yashsinghal533@gmail.com)
+- 💼 LinkedIn: [Yash Singhal](https://www.linkedin.com/in/yash-singhal-gbpiet)
+- 🐙 GitHub: [yashsinghal11](https://github.com/yashsinghal11)
+
+---
+
+\<p align="center">
+&#x20; \<em>Always learning, building, and exploring the world of data! 🚀\</em>
+\</p>
